@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنشطة وخدمات Fitnation Pro</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/style.css">
+    <style>
+        :root { --brand-green: #73d844; --deep-dark: #0a0a0a; --soft-dark: #151515; }
+        body { background-color: var(--deep-dark); color: #fff; font-family: 'Cairo', sans-serif; }
+        .accent-color { color: var(--brand-green); }
+        .bg-brand { background-color: var(--brand-green); }
+        
+        /* Hero Section */
+        .hero-activities {
+            padding: 80px 0;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('../Styles/Photos/3.jpg') no-repeat;
+            background-size: cover; background-position: center;
+            border-bottom: 5px solid var(--brand-green);
+        }
+
+        /* Category Header */
+        .category-header {
+            border-right: 5px solid var(--brand-green);
+            padding-right: 15px;
+            margin-bottom: 40px;
+        }
+
+        /* Activity Card */
+        .activity-card {
+            background: var(--soft-dark);
+            border: 1px solid #222;
+            border-radius: 15px;
+            transition: 0.3s;
+            height: 100%;
+        }
+        .activity-card:hover {
+            border-color: var(--brand-green);
+            transform: translateY(-5px);
+        }
+        .activity-icon {
+            font-size: 2.5rem;
+            color: var(--brand-green) !important;
+            margin-bottom: 15px;
+        }
+        .badge-number {
+            background: var(--brand-green);
+            color: #000;
+            width: 30px; height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center; justify-content: center;
+            font-weight: bold; margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+            <nav
+      class="navbar navbar-expand-lg navbar-light sticky-top bg-white shadow-sm py-2"
+    >
+      <div class="container">
+        <div class="navbar-brand d-flex align-items-center" >
+          <img
+            src="../Styles/Photos/newlogo.jpeg"
+            alt="Pro Sports Logo"
+            class="d-inline-block align-top"
+            style="height: 60px; width: 100; object-fit: contain"
+          />
+        </div>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active-link px-3 fw-bold" href="../index.html">الذهاب للرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark px-3 fw-medium" href="../About/about.html">تعرف علينا</a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link text-dark px-3 fw-medium" href="../index.html#contact">الذهاب للتواصل</a>
+            </li>
+
+          </ul>
+
+          <a
+            href="tel:0579799137"
+            class="btn nav-btn rounded-pill px-4 fw-bold py-2"
+            >تواصل الآن</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-activities text-center">
+        <div class="container">
+            <h1 class="fw-black display-4">عالم <span class="accent-color">الأبطال الصغار</span></h1>
+            <p class="lead text-white">نقدم أكثر من 19 نشاطاً رياضياً وصحياً مصمماً خصيصاً لتطوير طفلك في الدمام والخبر.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="fw-bold">الألعاب الرياضية الأساسية <span class="accent-color fs-4">🥇</span></h2>
+                <p class="text-white-50">نركز على بناء المهارات التنافسية والروح الرياضية منذ الصغر.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="activity-card p-4">
+                        <span class="badge-number">1</span>
+                        <div class="activity-icon"><i class="fa-solid fa-futbol"></i></div>
+                        <h4 class="fw-bold">كرة القدم (Football)</h4>
+                        <p class="small text-white-50">تعلم أصول اللعبة، التمرير، وروح الفريق في ملاعبنا المجهزة.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="activity-card p-4">
+                        <span class="badge-number">2</span>
+                        <div class="activity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <h4 class="fw-bold">السباحة (Swimming)</h4>
+                        <p class="small text-white-50">تعليم السباحة من الصفر مع منقذين محترفين وبيئة آمنة جداً.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="activity-card p-4">
+                        <span class="badge-number">3</span>
+                        <div class="activity-icon"><i class="fa-solid fa-basketball"></i></div>
+                        <h4 class="fw-bold">كرة السلة (Basketball)</h4>
+                        <p class="small text-white-50">تطوير الطول، التوافق العضلي العصبي، ومهارات التصويب.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="activity-card p-4">
+                        <span class="badge-number">4</span>
+                        <div class="activity-icon"><i class="fa-solid fa-user-ninja"></i></div>
+                        <h4 class="fw-bold">الكاراتيه (Karate)</h4>
+                        <p class="small text-white-50">الدفاع عن النفس، الانضباط، وبناء الشخصية القوية للأطفال.</p>
+                    </div>
+                </div>
+         <div class="col-lg-3 col-md-6">
+    <div class="activity-card p-4">
+        <span class="badge-number">5</span>
+        <div class="activity-icon"><i class="fa-solid fa-hand-fist"></i></div>
+        <h5 class="fw-bold text-white">كيك بوكسينج (Kick Boxing)</h5>
+        <p class="small text-white-50">تفريغ الطاقة وبناء عضلات قوية وسرعة بديهة.</p>
+    </div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+    <div class="activity-card p-4">
+        <span class="badge-number">6</span>
+        <div class="activity-icon"><i class="fa-solid fa-child-reaching"></i></div>
+        <h5 class="fw-bold text-white">الجمباز (Gymnastics)</h5>
+        <p class="small text-white-50">المرونة والرشاقة في أجمل صورها للأطفال من سن صغير.</p>
+    </div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+    <div class="activity-card p-4">
+        <span class="badge-number">7</span>
+        <div class="activity-icon"><i class="fa-solid fa-baseball-bat-ball"></i></div>
+        <h5 class="fw-bold text-white">التنس (Tennis)</h5>
+        <p class="small text-white-50">رياضة النبلاء لزيادة التركيز والسرعة وتناسق الحركة.</p>
+    </div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+    <div class="activity-card p-4">
+        <span class="badge-number">8</span>
+        <div class="activity-icon"><i class="fa-solid fa-racquet"></i></div>
+        <h5 class="fw-bold text-white">الاسكواش (Squash)</h5>
+        <p class="small text-white-50">نشاط مكثف وحماسي في ملاعبنا العالمية المجهزة.</p>
+    </div>
+</div>
+
+<div class="col-lg-6 col-md-12 text-center">
+    <div class="activity-card p-4 border-success d-flex align-items-center justify-content-center gap-4 flex-wrap">
+        <div>
+            <span class="badge-number">9</span>
+            <div class="activity-icon"><i class="fa-solid fa-mitten"></i></div>
+            <h5 class="fw-bold text-white">الملاكمة</h5>
+        </div>
+        <div class="vr bg-secondary d-none d-md-block" style="height: 60px;"></div>
+        <div>
+            <span class="badge-number">10</span>
+            <div class="activity-icon"><i class="fa-solid fa-music"></i></div>
+            <h5 class="fw-bold text-white">الزومبا</h5>
+        </div>
+        <div class="w-100 mt-2">
+            <p class="mb-0 small text-white-50">مزيج من القوة والرقص الإيقاعي للياقة بدنية لا تقاوم تحت إشراف متخصصين.</p>
+        </div>
+    </div>
+</div>                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-black">
+        <div class="container">
+            <div class="category-header border-success text-end" style="border-right:0; border-left: 5px solid var(--brand-green); padding-left:15px; padding-right:0;">
+                <h2 class="fw-bold">الأنشطة البدنية والصحية <span class="accent-color fs-4">🥈</span></h2>
+                <p class="text-white-50">نهتم بصحة الطفل الجسدية والنفسية واستشفائه.</p>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="p-3 border border-secondary rounded">
+                        <h6 class="fw-bold text-success">11. إيروبكس (Aerobics)</h6>
+                        <h6 class="fw-bold text-success">12. باليه (Ballet)</h6>
+                        <h6 class="fw-bold text-success">13. أكوا (Aqua)</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border border-secondary rounded">
+                        <h6 class="fw-bold text-success">14. جيم (Gym)</h6>
+                        <h6 class="fw-bold text-success">15. كروس فيت (CrossFit)</h6>
+                        <h6 class="fw-bold text-success">16. بخار (Steam)</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3 border border-secondary rounded">
+                        <h6 class="fw-bold text-success">17. لياقة بدنية (Fitness)</h6>
+                        <h6 class="fw-bold text-success">18. سبا (Spa)</h6>
+                        <h6 class="fw-bold text-success">19. مساج (Massage)</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 p-4 rounded-4 text-center shadow-lg" style="background: linear-gradient(90deg, #111, #1a1a1a); border: 2px solid var(--brand-green);">
+                <h3 class="fw-bold mb-3">لماذا تختار برامجنا الصحية؟</h3>
+                <p class="lh-lg">نحن في <span class="accent-color fw-bold">Fitnation Pro</span> لا نقدم مجرد تمارين، بل دورة حياة صحية متكاملة. من لحظة التدريب العنيف في الكروس فيت، وحتى لحظة الاسترخاء في السبا والمساج، نضمن لطفلك وللمشتركين توازناً مثالياً بين القوة والراحة. خدمات البخار والسبا مجهزة بأحدث الوسائل لضمان استشفاء عضلي سريع وصحة نفسية ممتازة.</p>
+                <div class="d-flex justify-content-center gap-3 mt-4">
+                    <a href="tel:0579799137" class="btn btn-brand px-4 py-2 fw-bold">تواصل معنا: 0579799137</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 text-center">
+        <div class="container">
+            <h2 class="fw-black mb-4">جاهز للانضمام إلى <span class="accent-color">Fitnation PRO SPORTS</span>؟</h2>
+            <p class="text-white-50">تفضل بزيارتنا في فروعنا بالدمام والخبر واكتشف العروض الحصرية.</p>
+            <a href="https://wa.me/966579799137" class="btn btn-outline-light rounded-pill px-5 py-3">
+                <i class="fab fa-whatsapp me-2"></i> سجل الآن عبر الواتساب
+            </a>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
